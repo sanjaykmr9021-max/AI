@@ -1,0 +1,43 @@
+h1{
+    color: brown;
+    text-decoration: dotted;
+    font-family: monospace;
+}
+body{
+    background-color: darkslategrey;
+    color: lightsalmon;
+}
+#n li:hover{
+    color: darkorchid;
+}
+#n li::before {
+    content: "🤖";
+}
+#n li:nth-child(3){
+    color: darkkhaki;
+}
+#n li:nth-child(4){
+    color: gold;
+}
+.e::first-letter{
+    color:rgb(35, 231, 35);
+    font-size: xx-large;
+}
+h2{
+    color: cornflowerblue;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-decoration: dashed;
+}
+#c::before{
+    content: "🎉✨";
+}
+p:not(:first-of-type){
+    text-decoration: underline;
+}
+a{
+    color: rgb(20, 220, 170);
+    text-decoration: line-through;
+}
+a:hover{
+    color: hotpink;
+}
